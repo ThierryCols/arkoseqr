@@ -1,0 +1,16 @@
+node_modules/
+.env
+.env.*
+!.env.example
+secrets/
+*.seed.json
+
+# local-only: contains the plaintext seed / gestixiId — never publish
+memory/
+.claude/
+
+# reverse-engineering artifacts (large / contain the APK)
+extracted/
+tools/
+*.xapk
+*.hasm

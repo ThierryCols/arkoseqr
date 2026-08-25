@@ -1,0 +1,9 @@
+{
+  "name": "Arkose QR",
+  "short_name": "Arkose QR",
+  "display": "standalone",
+  "background_color": "#2d2a26",
+  "theme_color": "#2d2a26",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png" }],
+  "start_url": "./"
+}

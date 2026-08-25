@@ -1,0 +1,12 @@
+{
+  "v": 1,
+  "kdf": {
+    "name": "PBKDF2",
+    "hash": "SHA-256",
+    "iterations": 600000,
+    "salt": "XPqjUozuiMFg7XasyH71Ag=="
+  },
+  "cipher": "AES-GCM",
+  "iv": "bF2bk8D2vczChjHv",
+  "ct": "v9EaJ4xxa/rV4WCA4CP5y4j0zI9LBoMeXpU6D2Qgg+bfaOlA1MEwUBtLMWPen9NiQo0vKL9f2KI1lsFOt64ekM3wDxQaxnxxBUYTZUhfnZreaaCoGO7Ph2CRZL9K"
+}
